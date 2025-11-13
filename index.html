@@ -24,6 +24,10 @@
           }
         }
     </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Expletus+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
 </head>
 
 <body>
@@ -34,7 +38,9 @@
     </audio>
 
     <div id="MenuScreen" style="display: block;">
-        <span class="jittery"> My Game </span>
+        <span class="jittery"> MI PORTAFOLIO </span>
+
+        <h1 id="NameC">Camilo Yacumal Giron</h1>
 
         <div class="container">
             <div class="game">
@@ -46,17 +52,14 @@
     
     <div id="gameScreen" style="display: none;">
 
-        <div style="position: absolute; margin-left: 23%; margin-top: 3%;">
-            <button onclick="loadSceen(1)">Home</button>
-            <button onclick="loadSceen(3)">Winner</button>
-            <button onclick="loadSceen(4)">GameOver</button>
+        <div class="container" style="margin-top: 3%; position: absolute; width: 100%; top: 0; left: 0;">
+            <div class="game">
+                <button onclick="loadSceen(1)">Inicio</button>
+                <button onclick="loadSceen(3)">Contacto</button>
+            </div>
         </div>
 
-        <div id="info">
-			Octree threejs demo - basic collisions with static triangle mesh<br />
-			MOUSE to look around and to throw balls<br/>
-			WASD to move and SPACE to jump
-		</div>
+    
 		<div id="container"></div>
 
     
@@ -69,8 +72,19 @@
 
     <div id="WinnerScreen" style="display: none;">
 
-        <span> Winner!</span>
-        <div class="container">
+        <span>Contacto</span>
+
+        <div class="social-container">
+            <p class="email-text">Email: <a href="mailto:camiloyacumal@gmail.com">camiloyacumal@gmail.com</a></p>
+            <div class="social-buttons">
+                <a href="https://www.instagram.com/tu_usuario" target="_blank" class="social-btn instagram">Instagram</a>
+                <a href="https://www.facebook.com/tu_usuario" target="_blank" class="social-btn facebook">Facebook</a>
+                <a href="https://x.com/tu_usuario" target="_blank" class="social-btn twitter">X</a>
+                <a href="https://www.linkedin.com/in/tu_usuario" target="_blank" class="social-btn linkedin">LinkedIn</a>
+            </div>
+        </div>
+
+        <div class="container" style="margin-top: 3%;">
             <div class="game">
                 <button id="playAgain" onclick="loadSceen(2)">Play again!</button>
             </div>
@@ -82,25 +96,7 @@
         </div>
     </div>
 
-    <div id="LoserScreen" style="display: none;">
 
-        <span> Game Over</span>
-        <div class="container">
-            <div class="game">
-                <button id="playAgain2" onclick="loadSceen(2)">Play again!</button>
-            </div>
-        </div>
-
-
-        <div class="containerLose">
-            <div class="sky">
-                <div class="stars"></div>
-                <div class="stars1"></div>
-                <div class="stars2"></div>
-                <div class="shooting-stars"></div>
-            </div>
-        </div>
-    </div>
 
     <script src="./src/js/animationLetters.js"></script>
     <script type="module" src="./src/js/game.js"></script>

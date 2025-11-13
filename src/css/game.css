@@ -17,6 +17,11 @@ a:hover {
 	text-decoration: underline;
 }
 
+
+#NameC{
+font-family: "Expletus Sans";
+
+}
 button {
 	cursor: pointer;
 	text-transform: uppercase;
